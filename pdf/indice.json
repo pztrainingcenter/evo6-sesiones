@@ -109,6 +109,26 @@
      "bytes": 294188
     }
    ]
+  },
+  {
+   "lunes": "2026-11-23",
+   "semana": 7,
+   "fechas": "23-27 nov 2026",
+   "carpeta": "2026-11-23 · Semana 7 · 23-27 nov 2026",
+   "archivos": [
+    {
+     "nombre": "EVO6_fichas_entrenador_23-27nov2026.pdf",
+     "ruta": "pdf/2026-11-23/EVO6_fichas_entrenador_23-27nov2026.pdf",
+     "sha256": "52570a7006e9fdf22f066aa2fdf83005d9467cd77702b2ac13f68e7e0cd3d9de",
+     "bytes": 335684
+    },
+    {
+     "nombre": "EVO6_hojas_sala_23-27nov2026.pdf",
+     "ruta": "pdf/2026-11-23/EVO6_hojas_sala_23-27nov2026.pdf",
+     "sha256": "1580804caa6b945e744461666b46800493af8295c5223794f1e6e7b8cd219bee",
+     "bytes": 297155
+    }
+   ]
   }
  ]
 }

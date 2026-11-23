@@ -47,6 +47,14 @@
    "meso": 2,
    "fase_nombre": "Acumulación",
    "archivo": "sesiones/2026-11-16.json"
+  },
+  {
+   "lunes": "2026-11-23",
+   "semana": 7,
+   "fechas": "23-27 nov 2026",
+   "meso": 2,
+   "fase_nombre": "Intensificación",
+   "archivo": "sesiones/2026-11-23.json"
   }
  ]
 }
