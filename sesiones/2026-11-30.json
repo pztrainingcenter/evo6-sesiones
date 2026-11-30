@@ -1,0 +1,1713 @@
+{
+ "semana": 8,
+ "meso": 2,
+ "fase": 4,
+ "fase_nombre": "Descarga y aprendizaje",
+ "fechas": "30 nov-4 dic 2026",
+ "lunes": "2026-11-30",
+ "dias": [
+  {
+   "fecha": "2026-11-30",
+   "dia": "Lunes 30 nov",
+   "tipo": "Power",
+   "nombre": "El reto de los 300",
+   "bloque": "Densidad y desafíos",
+   "org_sala": "6 postas · 1'20'' por posta · el 3.º es el reto: entre todos, 300 por ronda",
+   "rondas": 3,
+   "posta_t": "1'20''",
+   "cambio": "30''",
+   "descanso": "1'45''",
+   "reto": "LOS 300: el último ejercicio de cada posta suma para el grupo. Entre todos, 300 reps en cada ronda.",
+   "obj_rend_sala": "Ligero y rápido",
+   "obj_recomp_sala": "Ritmo cómodo, suma al grupo",
+   "claves": [
+    {
+     "id": "p1e1",
+     "ej": "Press de banca con mancuernas agarre neutro",
+     "dosis": "5 reps · RIR 3-4",
+     "clave": true,
+     "bas": "Mancuernas ligeras (RIR 4)",
+     "av": "Mancuernas medias con pausa en el pecho (RIR 3)",
+     "reps": [
+      5,
+      5
+     ],
+     "rir": 3,
+     "seg": null,
+     "kg": true,
+     "medida": "reps",
+     "impl": "mancuernas",
+     "posta": 1
+    },
+    {
+     "id": "p2e1",
+     "ej": "Remo en polea baja con agarre ancho",
+     "dosis": "6 reps · RIR 3-4",
+     "clave": true,
+     "bas": "Carga ligera (RIR 4)",
+     "av": "Carga media con pausa (RIR 3)",
+     "reps": [
+      6,
+      6
+     ],
+     "rir": 3,
+     "seg": null,
+     "kg": true,
+     "medida": "reps",
+     "impl": "polea",
+     "posta": 2
+    },
+    {
+     "id": "p3e1",
+     "ej": "Puente de glúteo con barra",
+     "dosis": "6 reps · RIR 3-4",
+     "clave": true,
+     "bas": "Barra ligera (RIR 4)",
+     "av": "Barra media con pausa arriba (RIR 3)",
+     "reps": [
+      6,
+      6
+     ],
+     "rir": 3,
+     "seg": null,
+     "kg": true,
+     "medida": "reps",
+     "impl": "barra",
+     "posta": 3
+    }
+   ],
+   "postas": [
+    {
+     "n": 1,
+     "zona": "BANCO + MANCUERNAS",
+     "ejercicios": [
+      {
+       "id": "p1e1",
+       "ej": "Press de banca con mancuernas agarre neutro",
+       "dosis": "5 reps · RIR 3-4",
+       "clave": true,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        5,
+        5
+       ],
+       "rir": 3,
+       "seg": null,
+       "impl": "mancuernas"
+      },
+      {
+       "id": "p1e2",
+       "ej": "Remo con mancuerna a 1 mano apoyado en banco",
+       "dosis": "5 reps c/lado",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        5,
+        5
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "mancuerna"
+      },
+      {
+       "id": "p1e3",
+       "ej": "Flexión con manos en el banco",
+       "dosis": "reto 300",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": null,
+       "rir": null,
+       "seg": null,
+       "impl": "mancuernas"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "zona": "RACK + POLEAS",
+     "ejercicios": [
+      {
+       "id": "p2e1",
+       "ej": "Remo en polea baja con agarre ancho",
+       "dosis": "6 reps · RIR 3-4",
+       "clave": true,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        6,
+        6
+       ],
+       "rir": 3,
+       "seg": null,
+       "impl": "polea"
+      },
+      {
+       "id": "p2e2",
+       "ej": "Face pull en polea de rodillas",
+       "dosis": "10 reps",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        10,
+        10
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "polea"
+      },
+      {
+       "id": "p2e3",
+       "ej": "Zancada alterna sin peso",
+       "dosis": "reto 300",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": null,
+       "rir": null,
+       "seg": null,
+       "impl": "barra"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "zona": "BARRA OLÍMPICA + ESTERILLAS",
+     "ejercicios": [
+      {
+       "id": "p3e1",
+       "ej": "Puente de glúteo con barra",
+       "dosis": "6 reps · RIR 3-4",
+       "clave": true,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        6,
+        6
+       ],
+       "rir": 3,
+       "seg": null,
+       "impl": "barra"
+      },
+      {
+       "id": "p3e2",
+       "ej": "Press de suelo con barra con subida explosiva",
+       "dosis": "5 reps",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        5,
+        5
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "barra"
+      },
+      {
+       "id": "p3e3",
+       "ej": "Escalador",
+       "dosis": "reto 300",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": null,
+       "rir": null,
+       "seg": null,
+       "impl": "barra"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "zona": "TRX + DOMINADAS",
+     "ejercicios": [
+      {
+       "id": "p4e1",
+       "ej": "Curl femoral en TRX",
+       "dosis": "6 reps",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": [
+        6,
+        6
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "otro"
+      },
+      {
+       "id": "p4e2",
+       "ej": "Curl de bíceps en TRX",
+       "dosis": "8 reps",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": [
+        8,
+        8
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "otro"
+      },
+      {
+       "id": "p4e3",
+       "ej": "Remo en TRX",
+       "dosis": "reto 300",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": null,
+       "rir": null,
+       "seg": null,
+       "impl": "otro"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "zona": "KETTLEBELLS + MINIBANDS",
+     "ejercicios": [
+      {
+       "id": "p5e1",
+       "ej": "Zancada atrás con KB en copa",
+       "dosis": "4 reps c/lado",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        4,
+        4
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "kb"
+      },
+      {
+       "id": "p5e2",
+       "ej": "Press de suelo con KB alterno",
+       "dosis": "5 reps c/lado",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        5,
+        5
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "kb"
+      },
+      {
+       "id": "p5e3",
+       "ej": "Puente de glúteo con miniband",
+       "dosis": "reto 300",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": null,
+       "rir": null,
+       "seg": null,
+       "impl": "otro"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "zona": "MINIBANDS + BANDAS",
+     "ejercicios": [
+      {
+       "id": "p6e1",
+       "ej": "Plancha lateral",
+       "dosis": "20''",
+       "clave": false,
+       "kg": false,
+       "medida": "seg",
+       "reps": null,
+       "rir": null,
+       "seg": 20,
+       "impl": "otro"
+      },
+      {
+       "id": "p6e2",
+       "ej": "Pull-apart con banda en diagonal",
+       "dosis": "10 reps",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": [
+        10,
+        10
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "otro"
+      },
+      {
+       "id": "p6e3",
+       "ej": "Patada de glúteo de pie con miniband",
+       "dosis": "reto 300",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": null,
+       "rir": null,
+       "seg": null,
+       "impl": "otro"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-01",
+   "dia": "Martes 1 dic",
+   "tipo": "Power",
+   "nombre": "Deportivo total",
+   "bloque": "Movimiento 3D",
+   "org_sala": "6 postas · 2'20'' por posta: trío a 40'' / 10'' · arrancar, frenar, aguantar",
+   "rondas": 2,
+   "posta_t": "2'20''",
+   "cambio": "30''",
+   "descanso": "2'",
+   "reto": "SEÑAL VISUAL: en los saltos y lanzamientos, sal cuando el entrenador levante la mano. ¡Ojos abiertos!",
+   "obj_rend_sala": "Explosivo y ligero",
+   "obj_recomp_sala": "Ritmo cómodo y continuo",
+   "claves": [
+    {
+     "id": "p1e2",
+     "ej": "Push press con mancuerna a 1 mano",
+     "dosis": "4 reps c/lado · RIR 3-4",
+     "clave": true,
+     "bas": "Mancuerna ligera (RIR 4)",
+     "av": "Mancuerna media a máxima velocidad (RIR 3)",
+     "reps": [
+      4,
+      4
+     ],
+     "rir": 3,
+     "seg": null,
+     "kg": true,
+     "medida": "reps",
+     "impl": "mancuerna",
+     "posta": 1
+    },
+    {
+     "id": "p5e1",
+     "ej": "Sentadilla trasera",
+     "dosis": "5 reps · RIR 3-4",
+     "clave": true,
+     "bas": "Barra ligera (RIR 4)",
+     "av": "Barra media con subida rápida (RIR 3)",
+     "reps": [
+      5,
+      5
+     ],
+     "rir": 3,
+     "seg": null,
+     "kg": true,
+     "medida": "reps",
+     "impl": "barra",
+     "posta": 5
+    }
+   ],
+   "postas": [
+    {
+     "n": 1,
+     "zona": "CÉSPED + MANCUERNAS",
+     "ejercicios": [
+      {
+       "id": "p1e1",
+       "ej": "Sentadilla con salto",
+       "dosis": "5 reps",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": [
+        5,
+        5
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "mancuernas"
+      },
+      {
+       "id": "p1e2",
+       "ej": "Push press con mancuerna a 1 mano",
+       "dosis": "4 reps c/lado · RIR 3-4",
+       "clave": true,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        4,
+        4
+       ],
+       "rir": 3,
+       "seg": null,
+       "impl": "mancuerna"
+      },
+      {
+       "id": "p1e3",
+       "ej": "Giro ruso con mancuerna",
+       "dosis": "10 reps",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        10,
+        10
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "mancuerna"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "zona": "BANCO / CAJÓN",
+     "ejercicios": [
+      {
+       "id": "p2e1",
+       "ej": "Salto al cajón",
+       "dosis": "4 reps",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": [
+        4,
+        4
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "otro"
+      },
+      {
+       "id": "p2e2",
+       "ej": "Aterrizaje desde el cajón",
+       "dosis": "4 reps",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": [
+        4,
+        4
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "otro"
+      },
+      {
+       "id": "p2e3",
+       "ej": "Equilibrio a 1 pierna con ojos cerrados",
+       "dosis": "10'' c/lado",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": null,
+       "rir": null,
+       "seg": 10,
+       "impl": "otro"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "zona": "TRX + DOMINADAS + KB",
+     "ejercicios": [
+      {
+       "id": "p3e1",
+       "ej": "Dominada explosiva",
+       "dosis": "3 reps",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": [
+        3,
+        3
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "kb"
+      },
+      {
+       "id": "p3e2",
+       "ej": "Swing a 1 mano con KB",
+       "dosis": "6 reps c/lado",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        6,
+        6
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "kb"
+      },
+      {
+       "id": "p3e3",
+       "ej": "Pallof isométrico con banda",
+       "dosis": "15'' c/lado",
+       "clave": false,
+       "kg": false,
+       "medida": "seg",
+       "reps": null,
+       "rir": null,
+       "seg": 15,
+       "impl": "otro"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "zona": "MANCUERNAS + BANDAS",
+     "ejercicios": [
+      {
+       "id": "p4e1",
+       "ej": "Sentadilla goblet con mancuerna",
+       "dosis": "6 reps",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        6,
+        6
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "mancuerna"
+      },
+      {
+       "id": "p4e2",
+       "ej": "Press de hombro con mancuernas de pie",
+       "dosis": "6 reps",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        6,
+        6
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "mancuernas"
+      },
+      {
+       "id": "p4e3",
+       "ej": "Leñador con banda",
+       "dosis": "6 reps c/lado",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": [
+        6,
+        6
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "otro"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "zona": "RACK + POLEAS",
+     "ejercicios": [
+      {
+       "id": "p5e1",
+       "ej": "Sentadilla trasera",
+       "dosis": "5 reps · RIR 3-4",
+       "clave": true,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        5,
+        5
+       ],
+       "rir": 3,
+       "seg": null,
+       "impl": "barra"
+      },
+      {
+       "id": "p5e2",
+       "ej": "Jalón al pecho con agarre estrecho",
+       "dosis": "8 reps",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        8,
+        8
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "polea"
+      },
+      {
+       "id": "p5e3",
+       "ej": "Press Pallof con giro en polea",
+       "dosis": "5 reps c/lado",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        5,
+        5
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "polea"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "zona": "SLAM BALL + WALL BALL",
+     "ejercicios": [
+      {
+       "id": "p6e1",
+       "ej": "Lanzamiento de slam ball rotacional",
+       "dosis": "5 reps c/lado",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        5,
+        5
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "bola"
+      },
+      {
+       "id": "p6e2",
+       "ej": "Lanzamiento de wall ball al pecho contra la pared",
+       "dosis": "6 reps",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        6,
+        6
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "bola"
+      },
+      {
+       "id": "p6e3",
+       "ej": "Aterrizaje a 1 pierna",
+       "dosis": "3 reps c/lado",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": [
+        3,
+        3
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "otro"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-02",
+   "dia": "Miércoles 2 dic",
+   "tipo": "Metcon",
+   "nombre": "EMOM Air Bike Sprints",
+   "bloque": "Metcon · EMOM",
+   "org_sala": "6 postas · cada minuto empieza una biserie: sprint corto + fuerza",
+   "rondas": 5,
+   "posta_t": "40''",
+   "cambio": "20''",
+   "descanso": "1'40''",
+   "reto": "SOLO NARIZ: en lo que sobre del minuto, respira solo por la nariz. Si no puedes, afloja el sprint.",
+   "obj_rend_sala": "Sprints al 80 %, técnica limpia",
+   "obj_recomp_sala": "Ritmo cómodo, respira",
+   "claves": [
+    {
+     "id": "p1e1",
+     "ej": "Air bike sprint",
+     "dosis": "10''",
+     "clave": true,
+     "bas": "Air bike a ritmo fuerte",
+     "av": "Air bike al 80 %",
+     "reps": null,
+     "rir": null,
+     "seg": 10,
+     "kg": false,
+     "medida": "cal",
+     "impl": "kb",
+     "posta": 1
+    },
+    {
+     "id": "p4e1",
+     "ej": "Remo inclinado con mancuernas",
+     "dosis": "6 reps",
+     "clave": true,
+     "bas": "Mancuernas ligeras",
+     "av": "Mancuernas medias con pausa",
+     "reps": [
+      6,
+      6
+     ],
+     "rir": null,
+     "seg": null,
+     "kg": true,
+     "medida": "reps",
+     "impl": "mancuernas",
+     "posta": 4
+    }
+   ],
+   "postas": [
+    {
+     "n": 1,
+     "zona": "AIR BIKE + KETTLEBELLS",
+     "ejercicios": [
+      {
+       "id": "p1e1",
+       "ej": "Air bike sprint",
+       "dosis": "10''",
+       "clave": true,
+       "kg": false,
+       "medida": "cal",
+       "reps": null,
+       "rir": null,
+       "seg": 10,
+       "impl": "kb"
+      },
+      {
+       "id": "p1e2",
+       "ej": "Puente de glúteo con KB",
+       "dosis": "6 reps",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        6,
+        6
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "kb"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "zona": "MANCUERNAS + BATTLE ROPE",
+     "ejercicios": [
+      {
+       "id": "p2e1",
+       "ej": "Zancada atrás con mancuernas",
+       "dosis": "3 reps c/lado",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        3,
+        3
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "mancuernas"
+      },
+      {
+       "id": "p2e2",
+       "ej": "Battle rope ondas alternas",
+       "dosis": "10''",
+       "clave": false,
+       "kg": false,
+       "medida": "seg",
+       "reps": null,
+       "rir": null,
+       "seg": 10,
+       "impl": "mancuernas"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "zona": "ESTERILLAS",
+     "ejercicios": [
+      {
+       "id": "p3e1",
+       "ej": "Flexión rápida",
+       "dosis": "5 reps",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": [
+        5,
+        5
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "otro"
+      },
+      {
+       "id": "p3e2",
+       "ej": "Escalador rápido",
+       "dosis": "10''",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": null,
+       "rir": null,
+       "seg": 10,
+       "impl": "otro"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "zona": "MANCUERNAS · TIRÓN",
+     "ejercicios": [
+      {
+       "id": "p4e1",
+       "ej": "Remo inclinado con mancuernas",
+       "dosis": "6 reps",
+       "clave": true,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        6,
+        6
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "mancuernas"
+      },
+      {
+       "id": "p4e2",
+       "ej": "Burpee",
+       "dosis": "4 reps",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": [
+        4,
+        4
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "mancuernas"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "zona": "BANCO + CÉSPED",
+     "ejercicios": [
+      {
+       "id": "p5e1",
+       "ej": "Fondos en banco con pies elevados",
+       "dosis": "6 reps",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": [
+        6,
+        6
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "otro"
+      },
+      {
+       "id": "p5e2",
+       "ej": "Rodillas altas en el sitio",
+       "dosis": "10''",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": null,
+       "rir": null,
+       "seg": 10,
+       "impl": "otro"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "zona": "TRX + DOMINADAS",
+     "ejercicios": [
+      {
+       "id": "p6e1",
+       "ej": "Remo en TRX con pausa",
+       "dosis": "6 reps",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": [
+        6,
+        6
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "otro"
+      },
+      {
+       "id": "p6e2",
+       "ej": "Face pull en TRX",
+       "dosis": "8 reps",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": [
+        8,
+        8
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "otro"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-03",
+   "dia": "Jueves 3 dic",
+   "tipo": "Power",
+   "nombre": "Complejo de bisagra",
+   "bloque": "Flujo de implemento",
+   "org_sala": "6 postas · 50'' por posta: 3 ejercicios seguidos sin soltar",
+   "rondas": 4,
+   "posta_t": "50''",
+   "cambio": "30''",
+   "descanso": "1'40''",
+   "reto": "ORDEN LIBRE: en la ronda 4 tú eliges el orden del complejo. Misma técnica, sin soltar.",
+   "obj_rend_sala": "Cadera rápida, peso ligero",
+   "obj_recomp_sala": "Encadenado y cómodo",
+   "claves": [
+    {
+     "id": "p1e3",
+     "ej": "Press militar con 2 KB",
+     "dosis": "5 reps · RIR 3-4",
+     "clave": true,
+     "bas": "1 KB a 2 manos (RIR 4)",
+     "av": "2 KB medias (RIR 3)",
+     "reps": [
+      5,
+      5
+     ],
+     "rir": 3,
+     "seg": null,
+     "kg": true,
+     "medida": "reps",
+     "impl": "kb2",
+     "posta": 1
+    },
+    {
+     "id": "p2e1",
+     "ej": "Peso muerto convencional con barra",
+     "dosis": "5 reps · RIR 3-4",
+     "clave": true,
+     "bas": "Barra ligera desde discos altos (RIR 4)",
+     "av": "Barra media (RIR 3)",
+     "reps": [
+      5,
+      5
+     ],
+     "rir": 3,
+     "seg": null,
+     "kg": true,
+     "medida": "reps",
+     "impl": "barra",
+     "posta": 2
+    }
+   ],
+   "postas": [
+    {
+     "n": 1,
+     "zona": "KETTLEBELLS · COMPLEJO 1",
+     "ejercicios": [
+      {
+       "id": "p1e1",
+       "ej": "Swing a 2 manos con KB",
+       "dosis": "8 reps",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        8,
+        8
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "kb"
+      },
+      {
+       "id": "p1e2",
+       "ej": "Sentadilla goblet con KB",
+       "dosis": "5 reps",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        5,
+        5
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "kb"
+      },
+      {
+       "id": "p1e3",
+       "ej": "Press militar con 2 KB",
+       "dosis": "5 reps · RIR 3-4",
+       "clave": true,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        5,
+        5
+       ],
+       "rir": 3,
+       "seg": null,
+       "impl": "kb2"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "zona": "BARRA OLÍMPICA · COMPLEJO 2",
+     "ejercicios": [
+      {
+       "id": "p2e1",
+       "ej": "Peso muerto convencional con barra",
+       "dosis": "5 reps · RIR 3-4",
+       "clave": true,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        5,
+        5
+       ],
+       "rir": 3,
+       "seg": null,
+       "impl": "barra"
+      },
+      {
+       "id": "p2e2",
+       "ej": "Tirón alto con barra",
+       "dosis": "5 reps",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        5,
+        5
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "barra"
+      },
+      {
+       "id": "p2e3",
+       "ej": "Cargada colgante con barra",
+       "dosis": "3 reps",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        3,
+        3
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "barra"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "zona": "MANCUERNAS · COMPLEJO 3",
+     "ejercicios": [
+      {
+       "id": "p3e1",
+       "ej": "Swing con mancuerna",
+       "dosis": "8 reps",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        8,
+        8
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "mancuerna"
+      },
+      {
+       "id": "p3e2",
+       "ej": "Peso muerto rumano con mancuernas",
+       "dosis": "6 reps",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        6,
+        6
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "mancuernas"
+      },
+      {
+       "id": "p3e3",
+       "ej": "Buenos días con mancuernas",
+       "dosis": "6 reps",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        6,
+        6
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "mancuernas"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "zona": "RACK + POLEAS",
+     "ejercicios": [
+      {
+       "id": "p4e1",
+       "ej": "Complejo de suelo a overhead con barra",
+       "dosis": "2 reps",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        2,
+        2
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "barra"
+      },
+      {
+       "id": "p4e2",
+       "ej": "Jalón al pecho en polea",
+       "dosis": "6 reps",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        6,
+        6
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "polea"
+      },
+      {
+       "id": "p4e3",
+       "ej": "Pallof isométrico en polea",
+       "dosis": "8'' c/lado",
+       "clave": false,
+       "kg": true,
+       "medida": "seg",
+       "reps": null,
+       "rir": null,
+       "seg": 8,
+       "impl": "polea"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "zona": "TRX + DOMINADAS",
+     "ejercicios": [
+      {
+       "id": "p5e1",
+       "ej": "Dominada con agarre neutro",
+       "dosis": "4 reps",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": [
+        4,
+        4
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "otro"
+      },
+      {
+       "id": "p5e2",
+       "ej": "Curl martillo con mancuernas",
+       "dosis": "6 reps",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        6,
+        6
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "mancuernas"
+      },
+      {
+       "id": "p5e3",
+       "ej": "Rodillas al pecho en TRX",
+       "dosis": "6 reps",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": [
+        6,
+        6
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "otro"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "zona": "MULTIPOWER + SLAM BALL",
+     "ejercicios": [
+      {
+       "id": "p6e1",
+       "ej": "Sentadilla en multipower con pausa",
+       "dosis": "5 reps",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        5,
+        5
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "multipower"
+      },
+      {
+       "id": "p6e2",
+       "ej": "Press de hombros en multipower",
+       "dosis": "5 reps",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        5,
+        5
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "multipower"
+      },
+      {
+       "id": "p6e3",
+       "ej": "Slam ball",
+       "dosis": "6 reps",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        6,
+        6
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "bola"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-04",
+   "dia": "Viernes 4 dic",
+   "tipo": "Power",
+   "nombre": "Revisión técnica",
+   "bloque": "Especiales",
+   "org_sala": "6 postas · 1'20'' por posta: técnica perfecta, carga ligera",
+   "rondas": 3,
+   "posta_t": "1'20''",
+   "cambio": "30''",
+   "descanso": "1'45''",
+   "reto": "OJO DE ENTRENADOR: en cada ronda hay una posta con corrección personal. Aplícala en el resto.",
+   "obj_rend_sala": "Técnica de examen, ligero",
+   "obj_recomp_sala": "Ritmo cómodo y continuo",
+   "claves": [
+    {
+     "id": "p1e1",
+     "ej": "Zancada estática con barra",
+     "dosis": "4 reps c/lado · RIR 3-4",
+     "clave": true,
+     "bas": "Barra vacía (RIR 4)",
+     "av": "Barra ligera con pausa abajo (RIR 3)",
+     "reps": [
+      4,
+      4
+     ],
+     "rir": 3,
+     "seg": null,
+     "kg": true,
+     "medida": "reps",
+     "impl": "barra",
+     "posta": 1
+    },
+    {
+     "id": "p1e2",
+     "ej": "Remo en polea baja con agarre neutro",
+     "dosis": "6 reps · RIR 3-4",
+     "clave": true,
+     "bas": "Carga ligera (RIR 4)",
+     "av": "Carga media con pausa (RIR 3)",
+     "reps": [
+      6,
+      6
+     ],
+     "rir": 3,
+     "seg": null,
+     "kg": true,
+     "medida": "reps",
+     "impl": "polea",
+     "posta": 1
+    },
+    {
+     "id": "p2e1",
+     "ej": "Press con mancuernas en banco",
+     "dosis": "5 reps · RIR 3-4",
+     "clave": true,
+     "bas": "Mancuernas ligeras (RIR 4)",
+     "av": "Mancuernas medias con pausa (RIR 3)",
+     "reps": [
+      5,
+      5
+     ],
+     "rir": 3,
+     "seg": null,
+     "kg": true,
+     "medida": "reps",
+     "impl": "mancuernas",
+     "posta": 2
+    }
+   ],
+   "postas": [
+    {
+     "n": 1,
+     "zona": "RACK + POLEAS",
+     "ejercicios": [
+      {
+       "id": "p1e1",
+       "ej": "Zancada estática con barra",
+       "dosis": "4 reps c/lado · RIR 3-4",
+       "clave": true,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        4,
+        4
+       ],
+       "rir": 3,
+       "seg": null,
+       "impl": "barra"
+      },
+      {
+       "id": "p1e2",
+       "ej": "Remo en polea baja con agarre neutro",
+       "dosis": "6 reps · RIR 3-4",
+       "clave": true,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        6,
+        6
+       ],
+       "rir": 3,
+       "seg": null,
+       "impl": "polea"
+      },
+      {
+       "id": "p1e3",
+       "ej": "Bird dog con pausa",
+       "dosis": "3 reps c/lado",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": [
+        3,
+        3
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "barra"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "zona": "BANCO + MANCUERNAS",
+     "ejercicios": [
+      {
+       "id": "p2e1",
+       "ej": "Press con mancuernas en banco",
+       "dosis": "5 reps · RIR 3-4",
+       "clave": true,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        5,
+        5
+       ],
+       "rir": 3,
+       "seg": null,
+       "impl": "mancuernas"
+      },
+      {
+       "id": "p2e2",
+       "ej": "Remo con mancuerna a 1 mano",
+       "dosis": "5 reps c/lado",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        5,
+        5
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "mancuerna"
+      },
+      {
+       "id": "p2e3",
+       "ej": "Hip thrust con mancuerna en banco",
+       "dosis": "8 reps",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        8,
+        8
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "mancuerna"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "zona": "CÉSPED + VALLAS",
+     "ejercicios": [
+      {
+       "id": "p3e1",
+       "ej": "Salto al frente con caída clavada",
+       "dosis": "3 reps",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": [
+        3,
+        3
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "otro"
+      },
+      {
+       "id": "p3e2",
+       "ej": "Flexión con palmada",
+       "dosis": "3 reps",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": [
+        3,
+        3
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "otro"
+      },
+      {
+       "id": "p3e3",
+       "ej": "Saltos de tobillo suaves",
+       "dosis": "10 reps",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": [
+        10,
+        10
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "otro"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "zona": "KETTLEBELLS",
+     "ejercicios": [
+      {
+       "id": "p4e1",
+       "ej": "Zancada inversa con KB",
+       "dosis": "3 reps c/lado",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        3,
+        3
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "kb"
+      },
+      {
+       "id": "p4e2",
+       "ej": "Flexión con manos en KB",
+       "dosis": "5 reps",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": [
+        5,
+        5
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "kb"
+      },
+      {
+       "id": "p4e3",
+       "ej": "Puente de glúteo a 1 pierna con KB",
+       "dosis": "5 reps c/lado",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        5,
+        5
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "kb"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "zona": "ESTERILLAS + MANCUERNAS",
+     "ejercicios": [
+      {
+       "id": "p5e1",
+       "ej": "Dead bug con mancuerna",
+       "dosis": "4 reps c/lado",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": [
+        4,
+        4
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "mancuerna"
+      },
+      {
+       "id": "p5e2",
+       "ej": "Plancha RKC",
+       "dosis": "20''",
+       "clave": false,
+       "kg": false,
+       "medida": "seg",
+       "reps": null,
+       "rir": null,
+       "seg": 20,
+       "impl": "mancuernas"
+      },
+      {
+       "id": "p5e3",
+       "ej": "Nórdico asistido con banda",
+       "dosis": "3 reps",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": [
+        3,
+        3
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "otro"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "zona": "TRX + DOMINADAS",
+     "ejercicios": [
+      {
+       "id": "p6e1",
+       "ej": "Remo en TRX con pies juntos",
+       "dosis": "8 reps",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": [
+        8,
+        8
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "otro"
+      },
+      {
+       "id": "p6e2",
+       "ej": "Elevación de gemelo a 2 piernas con mancuernas",
+       "dosis": "12 reps",
+       "clave": false,
+       "kg": true,
+       "medida": "reps",
+       "reps": [
+        12,
+        12
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "mancuernas"
+      },
+      {
+       "id": "p6e3",
+       "ej": "Y en TRX con pausa",
+       "dosis": "8 reps",
+       "clave": false,
+       "kg": false,
+       "medida": "reps",
+       "reps": [
+        8,
+        8
+       ],
+       "rir": null,
+       "seg": null,
+       "impl": "otro"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -55,6 +55,14 @@
    "meso": 2,
    "fase_nombre": "Intensificación",
    "archivo": "sesiones/2026-11-23.json"
+  },
+  {
+   "lunes": "2026-11-30",
+   "semana": 8,
+   "fechas": "30 nov-4 dic 2026",
+   "meso": 2,
+   "fase_nombre": "Descarga y aprendizaje",
+   "archivo": "sesiones/2026-11-30.json"
   }
  ]
 }

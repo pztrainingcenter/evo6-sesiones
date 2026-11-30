@@ -129,6 +129,26 @@
      "bytes": 297155
     }
    ]
+  },
+  {
+   "lunes": "2026-11-30",
+   "semana": 8,
+   "fechas": "30 nov-4 dic 2026",
+   "carpeta": "2026-11-30 · Semana 8 · 30 nov-4 dic 2026",
+   "archivos": [
+    {
+     "nombre": "EVO6_fichas_entrenador_30nov-4dic2026.pdf",
+     "ruta": "pdf/2026-11-30/EVO6_fichas_entrenador_30nov-4dic2026.pdf",
+     "sha256": "2ac5851fd5372e3aa54d0b8a2a14a211381691d63d73c8e5f251ab4b0ef3be59",
+     "bytes": 323224
+    },
+    {
+     "nombre": "EVO6_hojas_sala_30nov-4dic2026.pdf",
+     "ruta": "pdf/2026-11-30/EVO6_hojas_sala_30nov-4dic2026.pdf",
+     "sha256": "b1fc25ab36082674b7ee994670b3ee24054fd4bedd66c3c9f7c94a7ed33485f9",
+     "bytes": 288811
+    }
+   ]
   }
  ]
 }
