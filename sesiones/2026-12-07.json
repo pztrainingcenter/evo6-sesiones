@@ -776,13 +776,13 @@
     {
      "id": "p4e1",
      "ej": "Sentadilla sumo con KB",
-     "dosis": "reps en 20'' · int. 1",
+     "dosis": "20'' : máximas reps · int. 1",
      "clave": true,
      "bas": "KB ligera",
      "av": "KB pesada",
      "reps": null,
      "rir": null,
-     "seg": null,
+     "seg": 20,
      "kg": true,
      "medida": "reps",
      "impl": "kb",
@@ -911,13 +911,13 @@
       {
        "id": "p4e1",
        "ej": "Sentadilla sumo con KB",
-       "dosis": "reps en 20'' · int. 1",
+       "dosis": "20'' : máximas reps · int. 1",
        "clave": true,
        "kg": true,
        "medida": "reps",
        "reps": null,
        "rir": null,
-       "seg": null,
+       "seg": 20,
        "impl": "kb"
       },
       {

@@ -159,14 +159,14 @@
     {
      "nombre": "EVO6_fichas_entrenador_7-11dic2026.pdf",
      "ruta": "pdf/2026-12-07/EVO6_fichas_entrenador_7-11dic2026.pdf",
-     "sha256": "5e9c7682b171d1e84a7ded1dc83dfd9ab675f1ff1db94715b8aa0bb8af0517a3",
-     "bytes": 342479
+     "sha256": "99f4b0e00384f60d9eb231bf35f8fc70164b9e6661c75763ca41c95c6d5c79c7",
+     "bytes": 342503
     },
     {
      "nombre": "EVO6_hojas_sala_7-11dic2026.pdf",
      "ruta": "pdf/2026-12-07/EVO6_hojas_sala_7-11dic2026.pdf",
-     "sha256": "e37b203b01cd145a7631f84d82bae7af44cf4cbd391de2aa13c7c0ee362ef469",
-     "bytes": 294154
+     "sha256": "5eb58dda3fbb5b97782beba2f2b323fa670b30cc62024bb68d8f784c564fab99",
+     "bytes": 294189
     }
    ]
   }
