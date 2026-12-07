@@ -149,6 +149,26 @@
      "bytes": 288811
     }
    ]
+  },
+  {
+   "lunes": "2026-12-07",
+   "semana": 9,
+   "fechas": "7-11 dic 2026",
+   "carpeta": "2026-12-07 · Semana 9 · 7-11 dic 2026",
+   "archivos": [
+    {
+     "nombre": "EVO6_fichas_entrenador_7-11dic2026.pdf",
+     "ruta": "pdf/2026-12-07/EVO6_fichas_entrenador_7-11dic2026.pdf",
+     "sha256": "5e9c7682b171d1e84a7ded1dc83dfd9ab675f1ff1db94715b8aa0bb8af0517a3",
+     "bytes": 342479
+    },
+    {
+     "nombre": "EVO6_hojas_sala_7-11dic2026.pdf",
+     "ruta": "pdf/2026-12-07/EVO6_hojas_sala_7-11dic2026.pdf",
+     "sha256": "e37b203b01cd145a7631f84d82bae7af44cf4cbd391de2aa13c7c0ee362ef469",
+     "bytes": 294154
+    }
+   ]
   }
  ]
 }
