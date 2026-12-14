@@ -169,6 +169,26 @@
      "bytes": 294189
     }
    ]
+  },
+  {
+   "lunes": "2026-12-14",
+   "semana": 10,
+   "fechas": "14-18 dic 2026",
+   "carpeta": "2026-12-14 · Semana 10 · 14-18 dic 2026",
+   "archivos": [
+    {
+     "nombre": "EVO6_fichas_entrenador_14-18dic2026.pdf",
+     "ruta": "pdf/2026-12-14/EVO6_fichas_entrenador_14-18dic2026.pdf",
+     "sha256": "654cc5eb3e88ef169763a34ce57b94e4b6b2ad0a7a4eba53b179fe36e95a663b",
+     "bytes": 329827
+    },
+    {
+     "nombre": "EVO6_hojas_sala_14-18dic2026.pdf",
+     "ruta": "pdf/2026-12-14/EVO6_hojas_sala_14-18dic2026.pdf",
+     "sha256": "c35e8345d98053ad49a543fca6b385b720bf3a14c190ea82fe8ca8e5fbb966b0",
+     "bytes": 303063
+    }
+   ]
   }
  ]
 }

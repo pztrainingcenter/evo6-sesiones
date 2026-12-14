@@ -71,6 +71,14 @@
    "meso": 3,
    "fase_nombre": "Base",
    "archivo": "sesiones/2026-12-07.json"
+  },
+  {
+   "lunes": "2026-12-14",
+   "semana": 10,
+   "fechas": "14-18 dic 2026",
+   "meso": 3,
+   "fase_nombre": "Acumulación",
+   "archivo": "sesiones/2026-12-14.json"
   }
  ]
 }
